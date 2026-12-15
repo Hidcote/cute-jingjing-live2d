@@ -190,7 +190,7 @@ https://<studio 地址>/?pkg=<你的GitHub ID>/<仓库名>
 
 - 人设原案：**ZipZipPipe**
 - 上游角色：**溟月**、**上善无形**
-- 本包：**Hidcote**（[GitHub](https://github.com/Hidcote)）— 静态图立绘由 GPT-image-2.5 Sunburst 生成；拆层 / 864×1152 绑定 / `rig.json` / `whale_tail` 生成件
+- 本包：**Hidcote**（[GitHub](https://github.com/Hidcote)）— 静态图立绘由 GPT-image-2.5 Sunburst 生成，拆图流程使用 Nano Banana 3 辅助；拆层 / 864×1152 绑定 / `rig.json` / `whale_tail` 生成件
 - 渲染器：**LangCore Live2D Studio**（代码 AGPL-3.0；本包不含、不引用其自带素材）
 
 ## 已知限制
