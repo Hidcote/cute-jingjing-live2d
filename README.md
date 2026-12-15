@@ -16,6 +16,7 @@ Q 版鲸鱼女仆「鲸鲸」的**分层角色资源**：864×1152 原生透明 
 | | |
 |---|---|
 | 授权 | **CC BY-NC-SA 4.0**（署名 · 非商业 · 相同方式共享）→ [LICENSE.md](LICENSE.md) |
+| 宿主 / 渲染器 | [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio/)（开源项目，需用它加载本包） |
 | 加载 | `?pkg=Hidcote/cute-jingjing-live2d`（远程扩展包，见下） |
 | 画布 | 864 × 1152 |
 | 层数 | 48（zIndex -1 → 57） |
@@ -26,7 +27,7 @@ Q 版鲸鱼女仆「鲸鲸」的**分层角色资源**：864×1152 原生透明 
 > 它是「预渲染分层立绘 + JSON 骨架」的一套轻量方案：PNG 直接就是最终画质，靠 JSON 做位移/旋转/形变。
 
 > ⚠️ **这里只有素材和骨架，没有渲染器。** 呼吸、摆头、鲸尾物理、视线、口型都是
-> [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) 的 `src/engine/`
+> [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio/) 的 `src/engine/`
 > 实时算出来的，所以**单独打开这个仓库里的文件是动不起来的**——它要被 studio 加载（下面第 1 或第 2 种用法）。
 > 仓库根目录的 `langcore.json` 就是给 studio 的远程包清单。
 
@@ -34,7 +35,8 @@ Q 版鲸鱼女仆「鲸鲸」的**分层角色资源**：864×1152 原生透明 
 
 ### 1. 一行链接加载（推荐，零安装）
 
-仓库根目录带 `langcore.json`（schema v1），studio 可以直接把整个仓库当扩展包加载：
+仓库根目录带 `langcore.json`（schema v1），在开源项目
+[LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio/) 中可以直接把整个仓库当扩展包加载：
 
 ```
 https://<studio 地址>/?pkg=<你的GitHub ID>/<仓库名>
@@ -191,7 +193,7 @@ https://<studio 地址>/?pkg=<你的GitHub ID>/<仓库名>
 - 人设原案：**ZipZipPipe**
 - 上游角色：**溟月**、**上善无形**
 - 本包：**Hidcote**（[GitHub](https://github.com/Hidcote)）— 静态图立绘由 GPT-image-2.5 Sunburst 生成，拆图流程使用 Nano Banana 3 辅助；拆层 / 864×1152 绑定 / `rig.json` / `whale_tail` 生成件
-- 渲染器：**LangCore Live2D Studio**（代码 AGPL-3.0；本包不含、不引用其自带素材）
+- 渲染器：[LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio/)（代码 AGPL-3.0；本包不含、不引用其自带素材）
 
 ## 已知限制
 
