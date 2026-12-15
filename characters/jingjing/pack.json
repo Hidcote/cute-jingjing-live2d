@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "jingjing",
+  "order": 2,
+  "accent": "#3B6FE0",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "props": [],
+  "license": "CC-BY-NC-SA-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "鲸鲸",
+      "studioTitle": "鲸鲸 Studio",
+      "tagline": "Q 版鲸鱼女仆 · NB3 原生透明分层",
+      "featureHint": "鲸尾随裙摆摆动、发箍与垂耳独立物理、呆毛回弹",
+      "keywords": "鲸鲸 鲸鱼女仆 jingjing whale maid 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "鯨鯨",
+      "studioTitle": "鯨鯨 Studio",
+      "tagline": "Q 版鯨魚女僕 · NB3 原生透明分層",
+      "featureHint": "鯨尾隨裙擺擺動、髮箍與垂耳獨立物理、呆毛回彈",
+      "keywords": "鯨鯨 鯨魚女僕 jingjing whale maid 換角色 switch character"
+    },
+    "en": {
+      "name": "Jingjing",
+      "studioTitle": "Jingjing Studio",
+      "tagline": "Chibi Whale Maid · NB3 native transparent layers",
+      "featureHint": "Whale tail sway, independent headdress & fin physics, bouncy ahoge",
+      "keywords": "jingjing whale maid chibi switch character"
+    },
+    "ja": {
+      "name": "ジンジン",
+      "studioTitle": "ジンジン Studio",
+      "tagline": "Q版クジラメイド · NB3 ネイティブ透過レイヤー",
+      "featureHint": "クジラ尾の揺れ、ヘッドドレスとヒレの独立物理、アホゲの跳ね",
+      "keywords": "ジンジン クジラメイド キャラ切替 switch character"
+    },
+    "ko": {
+      "name": "징징",
+      "studioTitle": "징징 Studio",
+      "tagline": "Q버전 고래 메이드 · NB3 네이티브 투명 레이어",
+      "featureHint": "고래 꼬리 흔들림, 헤드드레스와 지느러미 독립 물리, 아호게 반동",
+      "keywords": "징징 고래 메이드 캐릭터 전환 switch character"
+    }
+  }
+}

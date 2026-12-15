@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "鲸鲸 · Q 版鲸鱼女仆角色包",
+    "zh-TW": "鯨鯨 · Q 版鯨魚女僕角色包",
+    "en": "Jingjing · Chibi Whale Maid Pack",
+    "ja": "鯨鯨（ジンジン）· Q 版クジラメイドパック",
+    "ko": "징징 · SD 고래 메이드 팩"
+  },
+  "description": "864×1152 原生透明 RGBA、48 层拆件的 Q 版鲸鱼女仆；含鲸尾/垂耳/呆毛物理，LangCore rig schema 2。",
+  "author": "Hidcote",
+  "license": "CC-BY-NC-SA-4.0",
+  "characters": [
+    {
+      "id": "jingjing",
+      "pack": "characters/jingjing/pack.json"
+    }
+  ]
+}
